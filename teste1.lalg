@@ -1,0 +1,16 @@
+program exemplo;
+var a, b: integer;
+
+begin
+read(a);
+
+a := (5 + );
+
+b := 10
+
+while (a > ) do
+begin
+    write(a);
+end;
+
+end.

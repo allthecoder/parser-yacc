@@ -1,0 +1,5 @@
+=== Analise Sintatica Iniciada ===
+Erro sintatico na linha 7: erro dentro de parenteses
+Erro sintatico na linha 9: recuperado ate ';'
+Erro sintatico na linha 11: erro em condicao
+=== Analise Finalizada ===
